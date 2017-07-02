@@ -18,7 +18,8 @@
     * Must do polyfill Fetch if not supported by browser
 * JSDocs - Automatic software docs
 * InversifyJS - IOC Container
-* Angular 2 - determine against React
+* Angular 2 - UX Development
+    * Further Research: against React
 * NativeScript - Multi-platform native development
 * GitHub - Version Control
 * Mocha - Testing
