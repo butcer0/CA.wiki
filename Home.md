@@ -32,7 +32,8 @@
 * ExpressJS - HTTP Requests
     * Further Research: Hapi, Sails, Koa
 * Selenium and Nightwatch - E2E Testing
-* PhantomJS - Headless Browsing
+* PhantomJS - Headless Browser Debugging
+* TravisCI - Continuous Integration Tools 
 
 
 ## Technology Libraries
