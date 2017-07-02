@@ -26,9 +26,14 @@
     * Further Research: against React
 * NativeScript - Multi-platform native development
 * GitHub - Version Control
-* Mocha - Unit Testing
+* Mocha and Chai - Test Assertions, Specs, and Suites 
+* Karma - Unit Testing
+* SinonJS - Test Spies and Stubs
 * ExpressJS - HTTP Requests
     * Further Research: Hapi, Sails, Koa
+* Selenium and Nightwatch - E2E Testing
+* PhantomJS - Headless Browsing
+
 
 ## Technology Libraries
 * Wit.AI - Natural Language AI
