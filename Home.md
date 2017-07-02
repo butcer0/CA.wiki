@@ -18,7 +18,7 @@
 * NativeScript - Multi-platform native development
 * GitHub - Version Control
 * Mocha - Testing
-* 
+* ExpressJS - HTTP Requests
 
 ## Technology Libraries
 * Wit.AI - Natural Language AI
