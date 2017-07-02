@@ -11,6 +11,7 @@
 * Webpack - Module Manager & Task Manager
 * Babel - Transpiler that allows target specific versions of js, while you code in any version of js
 * Grunt - Task Manager -> Automates Bundler
+    * Used with Watch, Sass, Nodemon (automated rebuild service)
     * Further Research: Gulp, Broccoli, Mimosa
     * Synchronous Orchestration
 * Fetch - Server Communications that returns Async Promises
