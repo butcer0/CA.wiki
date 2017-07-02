@@ -19,6 +19,7 @@
 * GitHub - Version Control
 * Mocha - Testing
 * ExpressJS - HTTP Requests
+    * Further Research: Hapi, Sails, Koa
 
 ## Technology Libraries
 * Wit.AI - Natural Language AI
