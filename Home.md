@@ -12,7 +12,7 @@
 * Babel - Transpiler that allows target specific versions of js, while you code in any version of js
 * Grunt - Task Manager -> Automates Bundler
     * Used with Watch, Sass, Concurrent, Nodemon (automated rebuild service)
-    * Further Research: Gulp, Broccoli, Mimosa
+    * Further Research: Gulp (Streaming tasks, faster, harder reasoning/writing), Broccoli, Mimosa
     * Synchronous Orchestration
 * Fetch - Server Communications that returns Async Promises
     * Further Research: Bluebird, Request, Axios libraries
