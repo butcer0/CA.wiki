@@ -1,0 +1,23 @@
+# Technology Stack
+* Node.js 
+* Typescript - Strongly typed transpiled js
+* AWS with PostGreSQL RDS - DataStore
+* SystemJS - Dynamic Module Loader -> tie multiple modules in multiple files instead of bundling in one big file
+    * Further Research: Browserify
+    * Optimized for HTTP/2 with multiple HTTP requests
+* Webpack - Module Manager & Task Manager
+* Babel - Transpiler that allows target specific versions of js, while you code in any version of js
+* Grunt - Task Manager -> Automates Bundler
+    * Further Research: Gulp, Broccoli, Mimosa
+* Fetch - Server Communications that returns Async Promises
+    * Further Research: Bluebird, Request, Axios libraries
+    * Must do polyfill Fetch if not supported by browser
+* JSDocs - Automatic software docs
+* InversifyJS - IOC Container
+* Angular 2 - determine against React
+* NativeScript - Multi-platform native development
+
+
+## Technology Libraries
+* Wit.AI - Natural Language AI
+
