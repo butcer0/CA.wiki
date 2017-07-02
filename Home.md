@@ -12,6 +12,7 @@
 * Babel - Transpiler that allows target specific versions of js, while you code in any version of js
 * Grunt - Task Manager -> Automates Bundler
     * Further Research: Gulp, Broccoli, Mimosa
+    * Synchronous Orchestration
 * Fetch - Server Communications that returns Async Promises
     * Further Research: Bluebird, Request, Axios libraries
     * Must do polyfill Fetch if not supported by browser
