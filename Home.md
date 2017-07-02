@@ -22,7 +22,7 @@
     * Further Research: against React
 * NativeScript - Multi-platform native development
 * GitHub - Version Control
-* Mocha - Testing
+* Mocha - Unit Testing
 * ExpressJS - HTTP Requests
     * Further Research: Hapi, Sails, Koa
 
