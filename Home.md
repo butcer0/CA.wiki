@@ -16,7 +16,9 @@
 * InversifyJS - IOC Container
 * Angular 2 - determine against React
 * NativeScript - Multi-platform native development
-
+* GitHub - Version Control
+* Mocha - Testing
+* 
 
 ## Technology Libraries
 * Wit.AI - Natural Language AI
