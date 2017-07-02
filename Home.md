@@ -6,6 +6,7 @@
 * PostGreSQL - ORM Datastore
     * ElephantSQL spin free init instances
 * Sequelize - Promise (async) based ORM
+    * Further Research: What are other corporations on same stack using for their ORM?
 * SystemJS - Dynamic Module Loader -> tie multiple modules in multiple files instead of bundling in one big file
     * Further Research: Browserify
     * Optimized for HTTP/2 with multiple HTTP requests
