@@ -3,8 +3,9 @@
 * Typescript - Strongly typed transpiled js
 * NPM - Package Manager
 * AWS [Amazon Web Services] - Cloud Server Solution
-* PostGreSQL - ORM Datastore
+* PosGreSQL - ORM Datastore
     * ElephantSQL spin free init instances
+    * Further Research: Resolve whether MongoDB (NoSQL) & Mongoose would be better fit than PostGres & Sequelize
 * Sequelize - Promise (async) based ORM
     * Further Research: What are other corporations on same stack using for their ORM?
 * SystemJS - Dynamic Module Loader -> tie multiple modules in multiple files instead of bundling in one big file
