@@ -25,6 +25,7 @@
 * Angular 2 - UX Development
     * Further Research: against React
 * NativeScript - Multi-platform native development
+* RadChart - Charting component optimized for mobile environments
 * GitHub - Version Control
 * Mocha and Chai - Test Assertions, Specs, and Suites 
 * Karma - Unit Testing
